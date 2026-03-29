@@ -96,6 +96,13 @@ curl -X POST http://localhost:8001/predict \
   "recommendation": "Immediate intervention needed — offer retention package."
 }
 ```
+## 🐳 Docker
+docker build -t churn-predictor .
+docker run -p 8001:8001 churn-predictor
+
+## 🧪 Tests
+pip install pytest httpx
+pytest test_predict.py -v
 
 ## 🔑 Key Features Driving Churn
 
